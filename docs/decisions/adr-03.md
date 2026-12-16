@@ -1,7 +1,12 @@
 # ADR-03: Model Selection, Harness Detection, and Package Namespace
 
 **Date:** 2026-08-11
-**Status:** Complete
+**Status:** Partly superseded by ADR-06
+
+> **Partly superseded by ADR-06.** Model selection and harness detection were retired with
+> routing; the code is preserved under the `iteration-1` git tag. The configuration
+> principles (defaults are code, config is data; invalid configuration is reported, not
+> absorbed) and the single top-level package still apply.
 
 **Supersedes:** the *Repository Structure* section of ADR-01.
 

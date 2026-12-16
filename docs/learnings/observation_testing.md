@@ -4,6 +4,13 @@
 **Instruments:** `scripts/observe.py` (passive), `scripts/substitute.py` (active)
 **Last updated:** 2026-08-12, after Run 3.
 
+> **Instruments retired.** `scripts/observe.py` and `scripts/substitute.py` were used on a
+> development branch and are preserved under the `iteration-1` git tag. The findings below
+> stand as evidence. The *Changes owed to the ADRs* table is kept for ADR-04 and ADR-05,
+> which ADR-06 has since deferred or partly superseded. Mentions of an "ADR-06 rule
+> decision" below predate the current ADR-06 and refer to a routing rule that was never
+> written.
+
 ---
 
 ## Purpose

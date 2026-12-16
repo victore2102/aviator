@@ -1,7 +1,11 @@
 # ADR-02: Scoring Criteria and Heuristic Values
 
 **Date:** 2026-08-07
-**Status:** Complete
+**Status:** Superseded by ADR-06
+
+> **Superseded by ADR-06.** AvIator no longer routes queries, so the scorer described here
+> was retired. The code is preserved under the `iteration-1` git tag. Kept as a record of
+> the original decision.
 
 ---
 

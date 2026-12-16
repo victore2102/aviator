@@ -1,7 +1,13 @@
 # ADR-05: Routing Cadence and Prompt Cache Economics
 
 **Date:** 2026-08-12
-**Status:** Complete
+**Status:** Partly superseded by ADR-06
+
+> **Partly superseded by ADR-06.** The routing decisions (sticky routing, the switching
+> horizon, checkpoint-only substitution) no longer apply because AvIator no longer routes.
+> The cache economics (what invalidates a cache, what a switch costs, and that the cost is
+> the switch rather than the destination) remain valid. Measured corrections are listed in
+> `docs/learnings/observation_testing.md` under *Changes owed to the ADRs*.
 
 ---
 
