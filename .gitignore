@@ -50,8 +50,8 @@ captures/
 *.capture.sse
 
 # ── Personal working docs (not repo content) ──
-/BUILD-PLAN.md
-/CONTEXT*
+# P2P session files and per-iteration context docs live here.
+.p2p/
 
 # ── Editors / OS ──
 .vscode/
