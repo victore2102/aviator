@@ -1,7 +1,11 @@
 # ADR-04: Interception Strategy and Model Resolution
 
 **Date:** 2026-08-12
-**Status:** Complete
+**Status:** Deferred by ADR-06
+
+> **Deferred by ADR-06.** v1 reads Claude Code's local session logs and does not intercept
+> traffic, so nothing here is built in v1. Routing-specific sections (model substitution,
+> the capability gate, effort routing, multi-harness adapters) are superseded outright.
 
 ---
 

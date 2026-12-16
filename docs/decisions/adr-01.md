@@ -1,7 +1,10 @@
 # ADR-01: Project Name and Repository Structure
 
 **Date:** 2026-08-07
-**Status:** Complete
+**Status:** Complete. The name stands; the repository structure is superseded by ADR-03.
+
+> **Iteration 1 record.** The name and its rationale still apply. The project's direction
+> changed in ADR-06.
 
 ---
 
