@@ -6,6 +6,10 @@
 **Supersedes:** ADR-02, and the routing decisions in ADR-03 and ADR-05.
 **Defers:** ADR-04.
 
+> **Corrected by ADR-07.** The measurements stand. The claim that a model switch throws away
+> the whole cached prefix does not hold exactly: part of the prompt survives. See
+> *Correction to ADR-06* in ADR-07.
+
 ---
 
 ## Context
