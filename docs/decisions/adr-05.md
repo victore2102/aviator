@@ -8,6 +8,9 @@
 > The cache economics (what invalidates a cache, what a switch costs, and that the cost is
 > the switch rather than the destination) remain valid. Measured corrections are listed in
 > `docs/learnings/observation_testing.md` under *Changes owed to the ADRs*.
+>
+> **Corrected by ADR-07.** A model switch does not discard the whole cached prefix: part of
+> the prompt was measured surviving switches. See *Correction to ADR-06* in ADR-07.
 
 ---
 

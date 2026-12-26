@@ -16,7 +16,8 @@ Evidence behind several of these decisions lives in
 | [02](adr-02.md) | Scoring criteria and heuristic values | Routing (retired) | Superseded by 06 |
 | [03](adr-03.md) | Model selection, harness detection, package namespace | Routing (retired) | Partly superseded by 06 |
 | [04](adr-04.md) | Interception strategy and model resolution | Routing (retired) | Deferred by 06 |
-| [05](adr-05.md) | Routing cadence and prompt cache economics | Routing (retired) | Partly superseded by 06 |
-| [06](adr-06.md) | The pivot from model router to session flight recorder | Flight recorder | Complete |
+| [05](adr-05.md) | Routing cadence and prompt cache economics | Routing (retired) | Partly superseded by 06; corrected by 07 |
+| [06](adr-06.md) | The pivot from model router to session flight recorder | Flight recorder | Complete; corrected by 07 |
+| [07](adr-07.md) | Session logs as the source of truth: format, per-call record, version policy | Flight recorder | Complete |
 
 The routing-era code is preserved under the `iteration-1` git tag.
